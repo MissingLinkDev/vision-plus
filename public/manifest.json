@@ -4,6 +4,6 @@
     "manifest_version": 1,
     "author": "Missing Link Dev",
     "description": "Adds per-token vision lights synced to token owners.",
-    "icon": "/icon.svg",
-    "background_url": "/background.html"
+    "icon": "/vision-plus/icon.svg",
+    "background_url": "/vision-plus/background.html"
 }
